@@ -75,9 +75,9 @@ Motore sviluppato per la simulazione storica ad alte prestazioni e la verifica d
 
 Risultati sperimentali:
 
-- Benchmark di **due giorni**: velocità di elaborazione **14,71 volte superiore** rispetto a MT5 Strategy Tester sul medesimo hardware.
+- Benchmark di **due giorni sullo stesso PC Windows**: nella sola fase di replay, il motore è stato **14,71 volte più rapido** di MT5 Strategy Tester nelle condizioni del test.
 - Incremento progressivo del vantaggio prestazionale all'aumentare della durata della simulazione.
-- Elaborazione di **91 giorni di mercato storico in meno di 7 minuti**, mentre MT5 Strategy Tester non è riuscito a completare il medesimo test.
+- In una prova separata su macOS, il motore ha completato il replay di **91 giorni di mercato storico in 6 min 56 s**.
 - Verifica della corrispondenza operativa attraverso test comparativi e produzione di documentazione scientifica e tecnica.
 
 Il codice sorgente, l'architettura interna e le metodologie proprietarie sono riservati.
@@ -211,9 +211,9 @@ An engine developed for high-performance historical simulation and the testing o
 
 Experimental results:
 
-- **Two-day benchmark:** processing speed **14.71 times that of** MT5 Strategy Tester on the same hardware.
+- **Two-day benchmark on the same Windows PC:** in the replay phase alone, the engine was **14.71 times as fast** as MT5 Strategy Tester under the test conditions.
 - A progressively increasing performance advantage as the simulation period becomes longer.
-- **91 days of historical market data processed in under 7 minutes**, while MT5 Strategy Tester was unable to complete the same test.
+- In a separate macOS test, the engine replayed **91 days of historical market data in 6 minutes and 56 seconds**.
 - Operational correspondence assessed through comparative testing, supported by scientific and technical documentation.
 
 Source code, internal architecture and proprietary methods are confidential.
